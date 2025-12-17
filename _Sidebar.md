@@ -1,0 +1,5 @@
+[Home](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki)  
+[Commands](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/commands)  
+[Config](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/config)  
+[Permissions](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/permissions)  
+[Tutorial](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/tutorial)
