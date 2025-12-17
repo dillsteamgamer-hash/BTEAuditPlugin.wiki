@@ -5,3 +5,6 @@ Fly around the region looking for the chunks that are shown (Note: You may spawn
 If any progress has been found run "/markRegion HP", if there is no progress run "/markRegion MFD"  
   
 And done! Time to start auditing the next region!
+
+
+Note: It is recommended to have JourneyMap installed in order to see the boundaries of regions. The grid of JourneyMap can be edited to just regions by ctrl+click on the grid button in the full screen map!
