@@ -14,6 +14,6 @@
 - [/deleteRegion](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/deleteRegion)
 
 ## Admin Commands
-- [/relodDatabase](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/reloadDatabase)
+- [/reloadDatabase](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/reloadDatabase)
 - [/reloadDatabaseWithAutodelete](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/reloadDatabaseWithAutodelete)
 - [/resetDatabase](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/resetDatabase)
