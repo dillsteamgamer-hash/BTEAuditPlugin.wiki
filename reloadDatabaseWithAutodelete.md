@@ -7,7 +7,9 @@ If "Test-Mode" is set to "true" in config then it will not delete any regions, a
 **BTEAuditPlugin.reloadDatabaseWithAutodelete**  
 This command's risk level is categorized as "Very High: Deletes data without any human interference!"
 
-## Warning
+## Warnings
 This command automatically deletes data from the main world, it is highly recommended to test this with "Test-Mode" set to "true" in config before using it!
+
+This has been tested on version 1.21 chunk generation only, however is designed to work on any version 1.2.1+ on vanilla, any plugins used to change how data is stored may not be compatible with this command.
   
-Again nether Dillsteamgamer (Author) or any other individual, are not responsible for any data lost through usage of the command, always take regular backups.
+Again neither Dillsteamgamer (Author) or any other individual, are not responsible for any data lost through usage of the command, always take regular backups.
