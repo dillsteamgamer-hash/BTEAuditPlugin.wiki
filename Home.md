@@ -5,6 +5,6 @@ It is strongly recommended to read all sections of this wiki to gain an understa
 Friendly Reminder: Neither Dillsteamgamer (Author) or any other persons are responsible for any loss of data as a result of using this plugin, it is recommended to take frequent backups of the world during usage of this plugin.
 
 ## Navigate!
-- [Commands](url)
-- [Config](url)
-- [Permissions](url)
+- [Commands](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/commands)
+- [Config](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/config)
+- [Permissions](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/permissions)
