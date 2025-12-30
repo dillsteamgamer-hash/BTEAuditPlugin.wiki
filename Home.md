@@ -8,4 +8,6 @@ Friendly Reminder: Neither Dillsteamgamer (Author) or any other persons are resp
 - [Commands](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/commands)
 - [Config](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/config)
 - [Permissions](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/permissions)
-- [Tutorial](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/tutorial)
+- [Tutorial](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/tutorial)  
+  
+- [Compatibility](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/Compatibility)
