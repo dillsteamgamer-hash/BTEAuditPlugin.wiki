@@ -1,7 +1,8 @@
 # /reloadDatabaseWithAutodelete
 ## Description
 Similar to /reloadDatabase, but will also delete any regions that have never been entered by a player.  
-If "Test-Mode" is set to "true" in config then it will not delete any regions, and instead write a message to the console for each region
+If "Test-Mode" is set to "true" in config then it will not delete any regions, and instead write a message to the console for each region.  
+This command should only ever be used under the conditions set out in the [Compatibility Page](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/Compatibility).  
 
 ## Permission
 **BTEAuditPlugin.reloadDatabaseWithAutodelete**  
