@@ -27,7 +27,6 @@ Datapacks that expand world height
 - MCV: 1.18+ 
 - This will depend on datapack, but I cannot find any that alter the NBT file format, so should be fine
 
-
+BT UK's CC-1.18.2 Converter
+- No version relevance
 ***
-**__WARNING__  
-Any servers that have used cubic chunks should not use the auto-delete command, this is due to uncertainty for how different methods convert the "cubes" to MCA chunks.**
