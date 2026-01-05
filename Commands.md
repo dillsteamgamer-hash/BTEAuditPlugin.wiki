@@ -8,12 +8,12 @@
 ## Auditor Commands
 - [/nextRegion](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/nextRegion)
 - [/markRegion](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/markRegion)
+- [/deleteRegion](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/deleteRegion)
 
 ## Higher Auditor Commands
 - [/nextDeleteRegion](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/nextDeleteRegion)
-- [/deleteRegion](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/deleteRegion)
 
 ## Admin Commands
 - [/reloadDatabase](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/reloadDatabase)
-- [/reloadDatabaseWithAutodelete](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/reloadDatabaseWithAutodelete)
+- [/reloadDatabaseWithQuickdelete](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/reloadDatabaseWithAutodelete)
 - [/resetDatabase](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/resetDatabase)
