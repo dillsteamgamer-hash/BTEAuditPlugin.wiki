@@ -4,7 +4,7 @@ Similar to /reloadDatabase, but will also allow for 1 stage verification any reg
 This command should only ever be used under the conditions set out in the [Compatibility Page](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/Compatibility).  
 
 ## Permission
-**BTEAuditPlugin.reloadDatabaseWithQuickdelete**  
+**BTEAuditPlugin.reloadDatabase**  
 This command's risk level is categorized as "Very High: Bypasses the 3 stage approval system!"
 
 ## Warnings
