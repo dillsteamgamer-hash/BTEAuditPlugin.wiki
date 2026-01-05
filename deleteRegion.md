@@ -7,5 +7,5 @@ Usage: /deleteRegion {yes/no}
 - no: Will reset the region to as "Unchecked"
 
 ## Permission
-**BTEAuditPlugin.deleteRegionFiles**  
+**BTEAuditPlugin.auditor**  
 This command's risk level is categorized as "High: Directly deletes data from the main world"
