@@ -1,6 +1,6 @@
 # /reloadDatabaseWithQuickdelete
 ## Description
-Similar to /reloadDatabase, but will also delete any regions that have never been entered by a player.    
+Similar to /reloadDatabase, but will also allow for 1 stage verification any regions that have never been entered by a player.    
 This command should only ever be used under the conditions set out in the [Compatibility Page](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/Compatibility).  
 
 ## Permission
