@@ -14,5 +14,4 @@ There are a variety of permissions that can be given to different roles within t
   
 - [BTEAuditPlugin.reloadDatabase](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/prmRLD)
 - [BTEAuditPlugin.resetDatabase](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/prmDRP)
-- [BTEAuditPlugin.reloadDatabaseWithAutodelete](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/prmRLDAD)
   
