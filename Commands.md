@@ -15,5 +15,4 @@
 
 ## Admin Commands
 - [/reloadDatabase](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/reloadDatabase)
-- [/reloadDatabaseWithQuickdelete](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/reloadDatabaseWithAutodelete)
 - [/resetDatabase](https://github.com/dillsteamgamer-hash/BTEAuditPlugin/wiki/resetDatabase)
